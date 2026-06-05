@@ -7,7 +7,7 @@ const ctaLink = 'https://cal.com/develop-and-transform/30min?overlayCalendar=tru
 const About = () => {
   useEffect(() => {
     document.title = 'About | Develop and Transform';
-    return () => { document.title = 'Market Access for Staffing Firms | Develop and Transform'; };
+    return () => { document.title = 'Market Access for B2B Firms | Develop and Transform'; };
   }, []);
 
   return (
@@ -38,10 +38,10 @@ const About = () => {
 
           <div className="space-y-6 text-base md:text-lg text-gray-300 leading-relaxed">
             <p>
-              Develop and Transform was founded by Tushar with one clear observation: staffing agencies are drowning in outreach noise while the companies that actually need them remain invisible until it is too late.
+              Develop and Transform was founded by Tushar with one clear observation: B2B firms are drowning in outreach noise while the companies that actually need them remain invisible until it is too late.
             </p>
             <p>
-              We are a market access agency. We do not sell leads, run cold email campaigns, or generate volume for the sake of activity. Instead, we operate a signal-monitoring and introduction infrastructure that connects staffing firms directly with verified decision-makers at companies under real, active hiring pressure.
+              We are a market access agency. We do not sell leads, run cold email campaigns, or generate volume for the sake of activity. Instead, we operate a signal-monitoring and introduction infrastructure that connects B2B firms directly with verified decision-makers at companies under real, active buying pressure.
             </p>
             <p>
               Our methodology — the Connector Model — is built on three pillars:
@@ -49,16 +49,16 @@ const About = () => {
             <ul className="space-y-3 pl-4">
               <li className="flex gap-2"><span className="text-cyan-500 shrink-0">1.</span><span><strong className="text-white">Continuous Signal Monitoring</strong> — We track funding rounds, capacity expansions, team scaling announcements, and operational pressure indicators to identify companies before they begin actively searching for staffing partners.</span></li>
               <li className="flex gap-2"><span className="text-cyan-500 shrink-0">2.</span><span><strong className="text-white">Strict Decision-Maker Qualification</strong> — Every contact is verified for executive authority, budget availability, and a historical track record of engaging external agencies.</span></li>
-              <li className="flex gap-2"><span className="text-cyan-500 shrink-0">3.</span><span><strong className="text-white">Timed Introductions</strong> — We facilitate introductions at the exact moment when urgency and authority align inside a target organisation, positioning your agency as the timely partner rather than another cold recruiter.</span></li>
+              <li className="flex gap-2"><span className="text-cyan-500 shrink-0">3.</span><span><strong className="text-white">Timed Introductions</strong> — We facilitate introductions at the exact moment when urgency and authority align inside a target organisation, positioning your firm as the timely partner rather than another cold outreach.</span></li>
             </ul>
             <p>
-              We operate on a strict exclusivity model: one agency per vertical. When you secure your territory, it is yours.
+              We operate on a strict exclusivity model: one firm per vertical. When you secure your territory, it is yours.
             </p>
             <p>
               Every engagement is backed by our 90-Day Proof Period. If we do not deliver verified, high-intent introductions within 90 days, we continue working at no additional cost until we do.
             </p>
             <p>
-              Based in the UK and serving staffing firms globally, Develop and Transform exists to solve the structural client acquisition problem that no amount of cold outreach can fix.
+              Based in the UK and serving B2B firms globally, Develop and Transform exists to solve the structural client acquisition problem that no amount of cold outreach can fix.
             </p>
           </div>
 
