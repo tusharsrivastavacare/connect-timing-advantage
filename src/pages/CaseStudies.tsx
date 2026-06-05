@@ -175,7 +175,7 @@ const CaseStudies = () => {
           </FadeIn>
           <FadeIn delay={150}>
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-              Case Studies
+              Success Stories
             </h1>
           </FadeIn>
           <FadeIn delay={300}>
@@ -283,7 +283,7 @@ const CaseStudies = () => {
                 <span className="font-bold text-white text-base">Develop and Transform</span>
               </div>
               <p className="text-sm text-gray-500 leading-relaxed max-w-xs">
-                Exclusive Market Access Agency for B2B firms. Bypass the client drought and access active buying committees.
+                Exclusive Market Access Agency for B2B firms. Bypass the client drought and access decision makers.
               </p>
             </div>
             <div className="flex flex-col gap-4">
