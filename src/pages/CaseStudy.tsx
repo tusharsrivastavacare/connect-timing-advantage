@@ -361,27 +361,9 @@ const CaseStudy = () => {
               Start entering at decision time.
             </h2>
             <p className="text-base md:text-lg text-gray-400 mb-8 md:mb-10">
-              Join the staffing agencies utilizing the Connector Model to bypass the client drought.
-            </p>
-            <AnimatedShinyButton url={ctaLink}>Request Access</AnimatedShinyButton>
-            <p className="text-xs md:text-sm text-gray-500 mt-3 md:mt-4">
-              Secure, zero-commitment relevance check. 90-Day Proof Period included.
-            </p>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* FOOTER */}
-      <footer className="px-4 md:px-6 pt-12 md:pt-16 pb-6 md:pb-8 border-t border-white/10 bg-white/[0.01]">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8 mb-10 md:mb-12">
-            <div className="flex flex-col gap-4">
-              <div className="flex items-center gap-2">
-                <img src={logoImg} alt="Develop and Transform logo" className="w-8 h-8" width="32" height="32" loading="lazy" />
-                <span className="font-bold text-white text-base">Develop and Transform</span>
-              </div>
-              <p className="text-sm text-gray-500 leading-relaxed max-w-xs">
-                Exclusive Market Access Agency for Staffing firms. Bypass the client drought and access active hiring committees.
+              Join the staffing agencies using the Connector Model to bypass the client drought and access active buying committees.
+...
+                Exclusive Market Access Agency for B2B Firms. Bypass the client drought and access active hiring committees.
               </p>
             </div>
             <div className="flex flex-col gap-4">
