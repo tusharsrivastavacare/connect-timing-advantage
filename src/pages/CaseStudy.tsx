@@ -96,7 +96,7 @@ const CaseStudy = () => {
       document.title = `${data.company} Case Study | Develop and Transform`;
     }
     return () => {
-      document.title = 'Market Access Agency for Staffing Firms | Develop and Transform';
+      document.title = 'Market Access Agency for B2B Firms | Develop and Transform';
     };
   }, [data]);
 
@@ -168,7 +168,7 @@ const CaseStudy = () => {
         <div className="relative z-10 max-w-4xl mx-auto">
           <FadeIn>
             <Link
-              to="/#wall-of-success-detail"
+              to="/case-studies"
               className="inline-flex items-center gap-2 text-gray-400 hover:text-white transition-colors text-sm mb-8 group"
             >
               <ChevronLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
@@ -362,7 +362,25 @@ const CaseStudy = () => {
             </h2>
             <p className="text-base md:text-lg text-gray-400 mb-8 md:mb-10">
               Join the staffing agencies using the Connector Model to bypass the client drought and access active buying committees.
-...
+            </p>
+            <AnimatedShinyButton url={ctaLink}>Request Access</AnimatedShinyButton>
+            <p className="text-xs md:text-sm text-gray-500 mt-3 md:mt-4">
+              Secure, zero-commitment relevance check. 90-Day Proof Period included.
+            </p>
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="px-4 md:px-6 pt-12 md:pt-16 pb-6 md:pb-8 border-t border-white/10 bg-white/[0.01]">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8 mb-10 md:mb-12">
+            <div className="flex flex-col gap-4">
+              <div className="flex items-center gap-2">
+                <img src={logoImg} alt="Develop and Transform logo" className="w-8 h-8" width="32" height="32" loading="lazy" />
+                <span className="font-bold text-white text-base">Develop and Transform</span>
+              </div>
+              <p className="text-sm text-gray-500 leading-relaxed max-w-xs">
                 Exclusive Market Access Agency for B2B Firms. Bypass the client drought and access active hiring committees.
               </p>
             </div>
