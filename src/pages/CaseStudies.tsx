@@ -182,11 +182,106 @@ const CaseStudies = () => {
             <p className="text-base md:text-lg text-gray-400 max-w-2xl mx-auto">
               Real results from B2B businesses that used signal-timed market access to reach verified decision-makers at the exact moment of need.
             </p>
-...
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* STATS BAR */}
+      <section className="py-10 md:py-14 border-y border-white/5 px-4 md:px-6">
+        <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 text-center">
+          {[
+            { value: '+$360K', label: 'Revenue Generated' },
+            { value: '8', label: 'Markets Accessed' },
+            { value: '90+', label: 'Placements Made' },
+            { value: '90-Day', label: 'Proof Period' },
+          ].map((stat, i) => (
+            <FadeIn key={i} delay={i * 80}>
+              <p className="text-2xl md:text-3xl font-bold text-white">{stat.value}</p>
+              <p className="text-xs text-gray-500 uppercase tracking-widest mt-1">{stat.label}</p>
+            </FadeIn>
+          ))}
+        </div>
+      </section>
+
+      {/* CASE STUDY GRID */}
+      <section className="py-16 md:py-24 px-4 md:px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid sm:grid-cols-2 gap-4 md:gap-8">
+            {caseStudies.map((study, i) => (
+              <FadeIn key={study.slug} delay={i * 60}>
+                <Link
+                  to={`/case-study/${study.slug}`}
+                  className="group p-6 md:p-8 rounded-2xl border border-white/10 bg-white/[0.02] hover:border-cyan-500/40 hover:bg-white/[0.04] transition-all duration-300 flex flex-col gap-5 block"
+                >
+                  <div className="flex items-center justify-between gap-4">
+                    <img
+                      src={study.logo}
+                      alt={study.logoAlt}
+                      className="h-8 w-auto object-contain opacity-80 group-hover:opacity-100 transition-opacity"
+                      width="120"
+                      height="32"
+                      loading="lazy"
+                    />
+                    <span className="text-xs uppercase tracking-widest text-cyan-400 shrink-0">{study.market}</span>
+                  </div>
+
+                  <div className="flex-1">
+                    <h2 className="text-lg md:text-xl font-bold mb-2 group-hover:text-cyan-300 transition-colors">
+                      {study.company}
+                      <span className="block text-xs font-normal text-gray-500 mt-0.5">{study.market} Case Study</span>
+                    </h2>
+                    <p className="text-sm text-gray-400 leading-relaxed">{study.blockage}</p>
+                  </div>
+
+                  <div className="border-t border-white/10 pt-4 flex items-end justify-between gap-4">
+                    <div>
+                      <p className="text-xs text-gray-500 uppercase tracking-widest mb-1">Outcome</p>
+                      <p className="text-sm font-semibold text-green-400 leading-relaxed">{study.outcome}</p>
+                    </div>
+                    <ChevronRight className="w-5 h-5 text-gray-600 group-hover:text-cyan-400 group-hover:translate-x-1 transition-all shrink-0" />
+                  </div>
+                </Link>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="py-16 md:py-24 px-4 md:px-6 relative overflow-hidden">
+        <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[400px] md:w-[800px] h-[200px] md:h-[400px] bg-cyan-500/10 rounded-full blur-[80px] md:blur-[150px]" />
+        <div className="relative max-w-3xl mx-auto text-center">
+          <FadeIn>
+            <h2 className="text-2xl md:text-4xl font-bold mb-4 md:mb-6">
+              Ready to be the next case study?
+            </h2>
             <p className="text-base md:text-lg text-gray-400 mb-8">
               Join the staffing agencies using the Connector Model to bypass the client drought and access active buying committees.
             </p>
-...
+            <a
+              href={ctaLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="shiny-cta-link"
+            >
+              <span>Request Access</span>
+            </a>
+            <p className="text-xs md:text-sm text-gray-500 mt-4">
+              Secure, zero-commitment relevance check. 90-Day Proof Period included.
+            </p>
+          </FadeIn>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="px-4 md:px-6 pt-12 md:pt-16 pb-6 md:pb-8 border-t border-white/10 bg-white/[0.01]">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8 mb-10 md:mb-12">
+            <div className="flex flex-col gap-4">
+              <div className="flex items-center gap-2">
+                <img src={logoImg} alt="Develop and Transform" className="w-8 h-8" width="32" height="32" loading="lazy" />
+                <span className="font-bold text-white text-base">Develop and Transform</span>
+              </div>
               <p className="text-sm text-gray-500 leading-relaxed max-w-xs">
                 Exclusive Market Access Agency for B2B Firms. Bypass the client drought and access active hiring committees.
               </p>
