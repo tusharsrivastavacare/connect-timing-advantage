@@ -96,7 +96,7 @@ const Index = () => {
 
   const processSteps = [
     { icon: <Search className="w-6 h-6" />, title: "Continuous Signal Monitoring", desc: "We monitor verifiable actions like funding rounds, capacity expansion announcements, and backend team scaling before the need goes public." },
-    { icon: <Filter className="w-6 h-6" />, title: "Strict Qualification", desc: "We filter exclusively for real hiring demand. That means identifying decision makers with the track record and authority to pay placement fees." },
+    { icon: <Filter className="w-6 h-6" />, title: "Strict Qualification", desc: "We filter exclusively for real buying demand. That means identifying decision makers with the track record and authority to engage and pay for external service partners." },
     { icon: <ArrowRightLeft className="w-6 h-6" />, title: "Controlled Introductions", desc: "There is no pitching. We introduce you at the exact moment of decision as a timely partner capable of absorbing their production pressure." }
   ];
 
@@ -169,7 +169,7 @@ const Index = () => {
           <FadeIn>
             <div className="inline-flex items-center gap-2 px-3 md:px-4 py-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-300 text-xs md:text-sm mb-6 md:mb-8">
               <Lock className="w-4 h-4 shrink-0" />
-              <span className="text-xs md:text-sm">Exclusive Market Access for Staffing Agencies</span>
+              <span className="text-xs md:text-sm">Exclusive Market Access for B2B Firms</span>
             </div>
           </FadeIn>
 
@@ -215,7 +215,7 @@ const Index = () => {
 
           <FadeIn delay={400}>
             <p className="text-base md:text-lg lg:text-xl text-gray-400 max-w-2xl mx-auto mb-8 md:mb-10">
-              We facilitate controlled introductions between staffing firms and companies under real hiring pressure. You enter as a timely partner, not another cold recruiter.
+              We facilitate controlled introductions between B2B firms and companies under real buying pressure. You enter as a timely partner, not another cold outreach.
             </p>
           </FadeIn>
 
@@ -306,7 +306,7 @@ const Index = () => {
                   <>
                     <img
                       src={videoThumbnail}
-                      alt="How the Connector Model works — staffing agency market access explainer video"
+                      alt="How the Connector Model works — B2B market access explainer video"
                       className="absolute inset-0 w-full h-full object-cover rounded-xl"
                       width="800"
                       height="450"
@@ -343,9 +343,9 @@ const Index = () => {
       <section className="py-16 md:py-24 px-4 md:px-6">
         <div className="max-w-7xl mx-auto">
           <FadeIn className="text-center mb-12 md:mb-16">
-            <h2 className="text-2xl md:text-4xl lg:text-5xl font-bold mb-4 md:mb-6">Why Staffing Agencies Struggle to Find Clients</h2>
+            <h2 className="text-2xl md:text-4xl lg:text-5xl font-bold mb-4 md:mb-6">Why B2B Firms Struggle to Find Clients</h2>
             <p className="text-base md:text-lg text-gray-400 max-w-2xl mx-auto">
-              Candidates are not the bottleneck anymore. The structural crisis in modern staffing is acquiring verified access to decision makers who are actually buying.
+              Volume is not the bottleneck anymore. The structural crisis in modern B2B is acquiring verified access to decision makers who are actually buying.
             </p>
           </FadeIn>
 
@@ -647,7 +647,7 @@ const Index = () => {
                   <div className="space-y-2">
                     <p className="font-medium text-gray-200">Decision makers.</p>
                     <ul className="space-y-1.5 pl-4">
-                      <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>We strictly qualify for executive authority and a historical track record of paying agency placement fees.</span></li>
+                      <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>We strictly qualify for executive authority and a historical track record of engaging and paying external service partners.</span></li>
                       <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>You will not be wasting time with mid-level managers who cannot authorize a contract.</span></li>
                     </ul>
                   </div>
@@ -671,7 +671,7 @@ const Index = () => {
                     <p className="font-medium text-gray-200">No.</p>
                     <ul className="space-y-1.5 pl-4">
                       <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>We operate on a strict exclusivity model per specific vertical.</span></li>
-                      <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>Our goal is to position you as the sole timely partner when a hiring committee is activated.</span></li>
+                      <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>Our goal is to position you as the sole timely partner when a buying committee is activated.</span></li>
                       <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>Saturating our own introductions with competing agencies would completely destroy the trust we build with these decision-makers.</span></li>
                     </ul>
                     <p>When you secure your territory, it is yours.</p>
@@ -679,7 +679,7 @@ const Index = () => {
                 )
               },
               {
-                q: "What if the target company already has an internal Talent Acquisition team or uses a VMS?",
+                q: "What if the target company already has internal teams handling this in-house?",
                 a: (
                   <div className="space-y-2">
                     <p>We specifically monitor for signals where internal capacity is maxed out or failing, such as:</p>
@@ -688,7 +688,7 @@ const Index = () => {
                       <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>Massive backend build-outs</span></li>
                       <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>Missed product deadlines</span></li>
                     </ul>
-                    <p>We bypass rigid VMS portals by facilitating direct introductions to the executive sponsors (e.g., VP of Engineering) who are experiencing the immediate operational pain and have the authority to approve outside agency support.</p>
+                    <p>We bypass internal gatekeeping by facilitating direct introductions to the executive sponsors who are experiencing the immediate operational pain and have the authority to approve outside support.</p>
                   </div>
                 )
               },
@@ -703,7 +703,7 @@ const Index = () => {
                       <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>The strict qualification matrix</span></li>
                       <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>The initial controlled introductions</span></li>
                     </ul>
-                    <p>Your team only steps in when a verified decision-maker has already agreed to a relevance check call regarding their active hiring pressure.</p>
+                    <p>Your team only steps in when a verified decision-maker has already agreed to a relevance check call regarding their active buying pressure.</p>
                   </div>
                 )
               },
@@ -713,10 +713,10 @@ const Index = () => {
                   <div className="space-y-2">
                     <p>Because we do not sell bulk lead lists, we do not charge like a traditional lead-gen vendor. During your strategy audit, we:</p>
                     <ul className="space-y-1.5 pl-4">
-                      <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>Assess your average placement fee and close rate</span></li>
+                      <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>Assess your average deal size and close rate</span></li>
                       <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>Map out a precise ROI timeline</span></li>
                     </ul>
-                    <p>If the economics make sense to deploy our infrastructure for your agency, we operate on a retained partnership model, which is entirely de-risked by our 90-Day Proof Period.</p>
+                    <p>If the economics make sense to deploy our infrastructure for your firm, we operate on a retained partnership model, which is entirely de-risked by our 90-Day Proof Period.</p>
                   </div>
                 )
               },
@@ -728,7 +728,7 @@ const Index = () => {
                     <p>"Access" means you are immediately plugged into a private buyer ecosystem where we already maintain active, continuous visibility.</p>
                     <ul className="space-y-1.5 pl-4">
                       <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>We do not sell lists and we do not run spray-and-pray email campaigns.</span></li>
-                      <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>When highly relevant conversations and hiring signals surface, we route them directly to your firm.</span></li>
+                      <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>When highly relevant conversations and buying signals surface, we route them directly to your firm.</span></li>
                       <li className="flex gap-2"><span className="text-cyan-500 shrink-0">&#8226;</span><span>You bypass the noise and enter the room at the exact moment a decision is being made.</span></li>
                     </ul>
                   </div>
@@ -748,7 +748,7 @@ const Index = () => {
                     </div>
                     <div className="space-y-1">
                       <p className="font-medium text-gray-200">We</p>
-                      <p className="pl-4">are a proactive infrastructure partner. We operate continuously inside the market on your behalf by actively mapping scaling teams, strategically positioning your agency's authority, and routing high-intent conversations to you the moment they emerge.</p>
+                      <p className="pl-4">are a proactive infrastructure partner. We operate continuously inside the market on your behalf by actively mapping scaling teams, strategically positioning your firm's authority, and routing high-intent conversations to you the moment they emerge.</p>
                     </div>
                     <p>We don't react to the market; we monitor its underlying signals.</p>
                   </div>
@@ -783,7 +783,7 @@ const Index = () => {
               Stop guessing on attribution.<br />Start entering at decision time.
             </h2>
             <p className="text-base md:text-lg text-gray-400 mb-8 md:mb-10">
-              Join the staffing agencies utilizing the Connector Model to bypass the client drought.
+              Join the B2B firms utilizing the Connector Model to bypass the client drought.
             </p>
             <AnimatedShinyButton url={ctaLink}>
               Request Access
@@ -805,7 +805,7 @@ const Index = () => {
                 <span className="font-bold text-white text-base">Develop and Transform</span>
               </div>
               <p className="text-sm text-gray-500 leading-relaxed max-w-xs">
-                Exclusive Market Access Agency for Staffing firms. Bypass the client drought and access active hiring committees.
+                Exclusive Market Access Agency for B2B Firms. Bypass the client drought and access active buying committees.
               </p>
             </div>
 
@@ -839,7 +839,7 @@ const Index = () => {
               >
                 LinkedIn
               </a>
-              <p className="text-sm text-gray-500">Remote · Serving staffing firms globally</p>
+              <p className="text-sm text-gray-500">Remote · Serving B2B firms globally</p>
               <a
                 href={ctaLink}
                 target="_blank"
