@@ -199,14 +199,14 @@ const Index = () => {
                     className="absolute -inset-2 bg-gradient-to-r from-cyan-500 to-blue-500 blur-2xl opacity-25 rounded-full"
                   />
                   <span className="relative text-shimmer text-3xl md:text-5xl lg:text-6xl">
-                    Access Active Hiring
+                    Access Ready-to-Buy
                   </span>
                 </span>
               </span>
               <span className="block">
                 <span className="relative inline-block">
                   <span className="relative text-shimmer text-3xl md:text-5xl lg:text-6xl">
-                    Committees.
+                    Decision Makers.
                   </span>
                 </span>
               </span>
