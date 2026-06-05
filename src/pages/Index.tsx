@@ -306,7 +306,7 @@ const Index = () => {
                   <>
                     <img
                       src={videoThumbnail}
-                      alt="How the Connector Model works — staffing agency market access explainer video"
+                      alt="How the Connector Model works — B2B market access explainer video"
                       className="absolute inset-0 w-full h-full object-cover rounded-xl"
                       width="800"
                       height="450"
