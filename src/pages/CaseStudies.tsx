@@ -180,7 +180,7 @@ const CaseStudies = () => {
           </FadeIn>
           <FadeIn delay={300}>
             <p className="text-base md:text-lg text-gray-400 max-w-2xl mx-auto">
-              Real results from staffing firms and B2B businesses that used signal-timed market access to reach verified decision-makers at the exact moment of hiring need.
+              Real results from B2B businesses that used signal-timed market access to reach verified decision-makers at the exact moment of need.
             </p>
           </FadeIn>
         </div>
@@ -256,7 +256,7 @@ const CaseStudies = () => {
               Ready to be the next case study?
             </h2>
             <p className="text-base md:text-lg text-gray-400 mb-8">
-              Join the staffing agencies using the Connector Model to bypass the client drought and access active hiring committees.
+              Join the staffing agencies using the Connector Model to bypass the client drought and access active buying committees.
             </p>
             <a
               href={ctaLink}
@@ -283,7 +283,7 @@ const CaseStudies = () => {
                 <span className="font-bold text-white text-base">Develop and Transform</span>
               </div>
               <p className="text-sm text-gray-500 leading-relaxed max-w-xs">
-                Exclusive Market Access Agency for Staffing firms. Bypass the client drought and access active hiring committees.
+                Exclusive Market Access Agency for B2B Firms. Bypass the client drought and access active hiring committees.
               </p>
             </div>
             <div className="flex flex-col gap-4">
