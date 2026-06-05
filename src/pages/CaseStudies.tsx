@@ -256,7 +256,7 @@ const CaseStudies = () => {
               Ready to be the next case study?
             </h2>
             <p className="text-base md:text-lg text-gray-400 mb-8">
-              Join the staffing agencies using the Connector Model to bypass the client drought and access active buying committees.
+              Join the B2B firms using the Connector Model to bypass the client drought and access active buying committees.
             </p>
             <a
               href={ctaLink}
@@ -283,7 +283,7 @@ const CaseStudies = () => {
                 <span className="font-bold text-white text-base">Develop and Transform</span>
               </div>
               <p className="text-sm text-gray-500 leading-relaxed max-w-xs">
-                Exclusive Market Access Agency for B2B Firms. Bypass the client drought and access active hiring committees.
+                Exclusive Market Access Agency for B2B firms. Bypass the client drought and access active buying committees.
               </p>
             </div>
             <div className="flex flex-col gap-4">

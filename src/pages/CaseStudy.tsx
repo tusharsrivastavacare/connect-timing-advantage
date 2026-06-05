@@ -361,7 +361,7 @@ const CaseStudy = () => {
               Start entering at decision time.
             </h2>
             <p className="text-base md:text-lg text-gray-400 mb-8 md:mb-10">
-              Join the staffing agencies using the Connector Model to bypass the client drought and access active buying committees.
+              Join the B2B firms using the Connector Model to bypass the client drought and access active buying committees.
             </p>
             <AnimatedShinyButton url={ctaLink}>Request Access</AnimatedShinyButton>
             <p className="text-xs md:text-sm text-gray-500 mt-3 md:mt-4">
@@ -381,7 +381,7 @@ const CaseStudy = () => {
                 <span className="font-bold text-white text-base">Develop and Transform</span>
               </div>
               <p className="text-sm text-gray-500 leading-relaxed max-w-xs">
-                Exclusive Market Access Agency for B2B Firms. Bypass the client drought and access active hiring committees.
+                Exclusive Market Access Agency for B2B firms. Bypass the client drought and access active buying committees.
               </p>
             </div>
             <div className="flex flex-col gap-4">
